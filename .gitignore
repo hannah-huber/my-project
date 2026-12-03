@@ -1,0 +1,187 @@
+/.quarto/
+**/*.quarto_ipynb
+
+
+# ==================================================
+# Operating System Files
+# ==================================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+.VolumeIcon.icns
+.DocumentRevisions-V100
+.TemporaryItems
+.apdisk
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Linux
+*~
+.directory
+
+# ==================================================
+# Python
+# ==================================================
+
+# Python bytecode and cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+virtualenv/
+.python-version
+
+# Python packaging and distribution
+build/
+dist/
+.eggs/
+*.egg
+*.egg-info/
+wheels/
+pip-wheel-metadata/
+MANIFEST
+
+# Python testing and coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.cache/
+nosetests.xml
+coverage.xml
+
+# Python type checking and linting
+.mypy_cache/
+.dmypy.json
+.pyre/
+.ruff_cache/
+.pytype/
+
+# Jupyter
+.ipynb_checkpoints/
+.jupyter/
+.jupyter_cache/
+
+# ==================================================
+# R
+# ==================================================
+
+# R workspace and history
+.Rhistory
+.RData
+.Ruserdata
+
+# RStudio project files
+.Rproj.user/
+*.Rproj
+
+# R package development
+.Rcheck/
+*.tar.gz
+*.Rcheck/
+renv/library/
+renv/staging/
+
+# R Markdown / knitr cache
+*_cache/
+cache/
+*.utf8.md
+*.knit.md
+
+# ==================================================
+# Quarto
+# ==================================================
+
+# Quarto project output
+.quarto/
+_freeze/
+_site/
+_book/
+*_files/
+
+# Quarto temporary files
+.quarto_tmp/
+.quarto_cache/
+
+# ==================================================
+# IDEs and Editors
+# ==================================================
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# JetBrains IDEs
+.idea/
+*.iml
+
+# Sublime Text
+*.sublime-workspace
+*.sublime-project
+
+# Vim
+*.swp
+*.swo
+*.swn
+*.un~
+
+# Emacs
+*~
+\#*\#
+
+# ==================================================
+# Logs and Temporary Files
+# ==================================================
+
+*.log
+*.tmp
+*.temp
+*.bak
+*.old
+*.orig
+*.rej
+*.pid
+*.seed
+*.stackdump
+
+# ==================================================
+# Environment Variables and Secrets
+# ==================================================
+
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# ==================================================
+# Miscellaneous
+# ==================================================
+
+# Temporary files
+tmp/
+temp/
+.cache/
+
+# OS-generated files
+*.DS_Store
+
